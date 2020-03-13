@@ -1,3 +1,5 @@
+https://docs.google.com/document/d/1orN_oDi02l8OIfWWCBnxiVmCp_FpyrLzxKd9yErGpVY/edit?usp=sharing
+
 Solving Problems
 When solving a problem like in a code interview, this articles outlines five steps on how to approach it:
 Read the problem completely twice.
